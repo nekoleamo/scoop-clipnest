@@ -1,10 +1,10 @@
 {
-  "version": "1.5.4",
+  "version": "1.5.5",
   "description": "剪贴板历史管理器，自带 NAS 同步",
   "homepage": "https://github.com/nekoleamo/clipnest",
   "license": "MIT",
-  "url": "https://github.com/nekoleamo/clipnest/releases/download/v1.5.4/clipnest-1.5.4-windows-x86_64.zip",
-  "hash": "fe9bc3194ce469700d09018e0aaae074fbcfa07b7f65a0e4f283d2216cf302b0",
+  "url": "https://github.com/nekoleamo/clipnest/releases/download/v1.5.5/clipnest-1.5.5-windows-x86_64.zip",
+  "hash": "f5eb01f2dc9801e65bc42b481c1512fe8a4fcc2f83154aedbbc2c7ad1c1e3718",
   "shortcuts": [
     ["clipnest.exe", "clipnest"]
   ],
